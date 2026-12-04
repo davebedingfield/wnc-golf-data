@@ -1662,7 +1662,7 @@
       "phone": "tel:8289669200",
       "closed": false,
       "usga_course_id": 211,
-      "nine_hole_course": true,
+      "nine_hole_course": false,
       "usga_rating_note": null,
       "holes": 18,
       "lat": 35.1060447,
